@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Найди нужный эмодзи по названию или ключевому слову.">
+  <title>Emoji Finder — поиск эмодзи</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>Emoji Finder</h1>
+    <p>Find emoji by keywords</p>
+  </header>
+
+  <main>
+    <label class="search-wrap" for="search">
+      <span class="search-icon" aria-hidden="true">⌕</span>
+      <input type="search" id="search" placeholder="Поиск эмодзи... Например: кот, сердце, солнце" autocomplete="off">
+      <button class="clear-button" id="clear" type="button" aria-label="Очистить поиск">×</button>
+    </label>
+    <div class="hint" id="hint">Введи слово, чтобы найти эмодзи</div>
+    <section id="emojis" class="emojis" aria-live="polite"></section>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </main>
+
+  <footer>Нажми на эмодзи, чтобы скопировать его</footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
